@@ -1,0 +1,30 @@
+# Case 02 - redacted header extract (source: Gmail Spam folder, RFC 822 raw view)
+# Redaction: recipient address/name/tokens -> [REDACTED_*]; hostnames, IPs, emails defanged; DKIM b=/bh= values truncated.
+# Only analysis-relevant headers retained (ARC seal/signature blobs and X-header opaque IDs omitted).
+
+From: [REDACTED_RECIPIENT] <ptpwnxmlbou[@]atkmpbbvd[.]us>
+Sender: cgxxtnlenkd
+To: me[@]aol[.]com
+Delivered-To: [REDACTED_RECIPIENT]
+Delivered-To: me[@]gmail[.]com
+Return-Path: <Return-imlnndz[@]hexadecimal-analysis[.]cloudforge[.]org-sys[.]copravage[.]com>
+Message-ID: <wabiiriubwpktdpbpmeabtnndiuuzm[@]q1qei0bsk8ba71yjpl>
+Subject: We've blocked your account! 🚫 Your photos and videos will be deleted on Sat, 12 Dec 2026 04:06:53 +0000 ⚠️ Renew your subscription for free now!
+Date: Sat, 12 Dec 2026 04:06:53 +0000
+List-Unsubscribe: <hxxp://lunvex[.]click/LEAVE=To>
+MIME-Version: 1.0
+Content-Type: multipart/digest; boundary="----=_Part_qxRazlRjQOiS_1129434735014.frqkvRcwiCF"
+Received-SPF: pass (google[.]com: domain of return-imlnndz[@]hexadecimal-analysis[.]cloudforge[.]org-sys[.]copravage[.]com designates 51[.]79[.]5[.]146 as permitted sender) client-ip=51[.]79[.]5[.]146;
+Authentication-Results: mx[.]google[.]com; spf=pass (google[.]com: domain of return-imlnndz[@]hexadecimal-analysis[.]cloudforge[.]org-sys[.]copravage[.]com designates 51[.]79[.]5[.]146 as permitted sender) smtp.mailfrom=Return-imlnndz[@]hexadecimal-analysis[.]cloudforge[.]org-sys[.]copravage[.]com
+ARC-Authentication-Results: i=1; mx[.]google[.]com; spf=pass (google[.]com: domain of return-imlnndz[@]hexadecimal-analysis[.]cloudforge[.]org-sys[.]copravage[.]com designates 51[.]79[.]5[.]146 as permitted sender) smtp.mailfrom=Return-imlnndz[@]hexadecimal-analysis[.]cloudforge[.]org-sys[.]copravage[.]com
+Received: by 2002:a05:6359:1c4:20b0:2ce:65e4:35b6 with SMTP id w4-n2csp1383228rwa; Fri, 11 Dec 2026 20:22:04 -0800 (PST)
+Received: from lunvex[.]click (shire-ir[.]prod-use1[.]investis[.]com. [51[.]79[.]5[.]146]) by mx[.]google[.]com with ESMTPS id ffacd0b85a97d-4e344bb98fesi7369639f8f.329.2026.12.11.20.22.03 for <[REDACTED_EMAIL]> (version=TLS1 cipher=ECDHE-ECDSA-AES128-SHA bits=128/128); Fri, 11 Dec 2026 20:22:04 -0800 (PST)
+Received: from efianalytics[.]com (efianalytics[.]com. 216[.]244[.]76[.]116)
+
+# --- LINK EXTRACT (static anchor href parsing; NEVER visited) ---
+# idx | anchor display text | defanged href (tokens/fragments/query values replaced)
+1 | 'RENEW NOW' | hxxps://storage[.]googleapis[.]com/convention12/convention.html#[REDACTED_TOKEN]
+2 | 'Unsubscribe' | hxxps://storage[.]googleapis[.]com/convention12/convention.html#[REDACTED_TOKEN]
+
+# --- BODY EXCERPT (text/plain if present, else tag-stripped HTML; first ~900 chars; redacted+defanged) ---
+⚠️ Storage Alert Your account has been disabled & Your photos will be deleted tonight Cloud Storage Notification ☁️ Cloud Storage ⚠️ Your payment method has expired. Update your billing information immediately to avoid losing access to your cloud storage. ✖️ Your Cloud Storage has been temporarily disabled. Your subscription could not be renewed successfully. Files stored in your Cloud may become inaccessible if no action is taken. Subscription Details Storage Plan 250 GB Product Cloud Storage Status Suspended Expiration Date 12-12-2026 FINAL NOTICE Your account is scheduled for permanent suspension. Photos, videos, documents and backups may be permanently removed if your subscription is not renewed today. RENEW NOW This notification was sent regarding your Cloud Storage subscription. If you no longer wish to receive these notifications, Unsubscribe

@@ -1,0 +1,39 @@
+# Case 03 - redacted header extract (source: Gmail Spam folder, RFC 822 raw view)
+# Redaction: recipient address/name/tokens -> [REDACTED_*]; hostnames, IPs, emails defanged; DKIM b=/bh= values truncated.
+# Only analysis-relevant headers retained (ARC seal/signature blobs and X-header opaque IDs omitted).
+
+From: "**Ace.Hardware**" <mvhgaxuqbqsgiojakaaw[@]azerkamlop[.]work>
+To: ahsxdyisiyorltqusllh[@]azerkamlop[.]work
+Delivered-To: [REDACTED_RECIPIENT]
+Delivered-To: alex[@]azerkamlop[.]work
+X-Original-To: <alex[@]azerkamlop[.]work>
+Return-Path: <return[@]hsggrmnudngtbvatfaaxas[.]camdvr[.]org>
+Return-Path: <pm_bounces[@]pm[.]mtasv[.]net>
+Message-ID: <6b1c8aff.af0e5041.19985.9d4fSMTPIN_ADDED_BROKEN[@]mx[.]google[.]com>
+Subject: ✅🌟2nd attempt for you,You've won a free YETI Patriotic Bundle!🎄#183783
+Date: Fri, 11 Dec 2026 20:58:35 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="UTF-8"
+Received-SPF: pass (google[.]com: domain of return[@]hsggrmnudngtbvatfaaxas[.]camdvr[.]org designates 163[.]172[.]122[.]25 as permitted sender) client-ip=163[.]172[.]122[.]25;
+Authentication-Results: mx[.]google[.]com; dkim=pass header.i=@pm[.]mtasv[.]net header.s=pm20250806 header.b=nOLIYPOH; dkim=permerror (no key for signature) header.i=@azerkamlop[.]work header.s=20261211205147pm header.b=W4bzNkIi; spf=pass (google[.]com: domain of return[@]hsggrmnudngtbvatfaaxas[.]camdvr[.]org designates 163[.]172[.]122[.]25 as permitted sender) smtp.mailfrom=return[@]hsggrmnudngtbvatfaaxas[.]camdvr[.]org; dmarc=fail (p=NONE sp=NONE dis=NONE) header.from=azerkamlop[.]work
+Authentication-Results: asp-relay-pe[.]jellyfish[.]systems; dkim=pass header.d=pm[.]mtasv[.]net header.s=pm20250806 header.b=nOLIYPOH; dkim=pass header.d=azerkamlop[.]work header.s=20261211205147pm header.b=W4bzNkIi; dmarc=pass (policy=none) header.from=azerkamlop[.]work; spf=pass (asp-relay-pe[.]jellyfish[.]systems: domain of pm_bounces[@]pm[.]mtasv[.]net designates 104[.]245[.]209[.]199 as permitted sender) smtp.mailfrom=pm_bounces[@]pm[.]mtasv[.]net
+ARC-Authentication-Results: i=1; mx[.]google[.]com; dkim=pass header.i=@pm[.]mtasv[.]net header.s=pm20250806 header.b=nOLIYPOH; dkim=permerror (no key for signature) header.i=@azerkamlop[.]work header.s=20261211205147pm header.b=W4bzNkIi; spf=pass (google[.]com: domain of return[@]hsggrmnudngtbvatfaaxas[.]camdvr[.]org designates 163[.]172[.]122[.]25 as permitted sender) smtp.mailfrom=return[@]hsggrmnudngtbvatfaaxas[.]camdvr[.]org; dmarc=fail (p=NONE sp=NONE dis=NONE) header.from=azerkamlop[.]work
+Received: by 2002:a05:6359:1c4:20b0:2ce:65e4:35b6 with SMTP id w4-n2csp1176899rwa; Fri, 11 Dec 2026 15:45:03 -0800 (PST)
+Received: from efianalytics[.]com (bolifofeades[.]galaxytechrock[.]site. [163[.]172[.]122[.]25]) by mx[.]google[.]com with ESMTPS id ffacd0b85a97d-4e345747461si6839836f8f.449.2026.12.11.15.45.02 for <[REDACTED_EMAIL]> (version=TLS1 cipher=ECDHE-ECDSA-AES128-SHA bits=128/128); Fri, 11 Dec 2026 15:45:03 -0800 (PST)
+Received: from pe-dovecot-director-ce-0[.]pe-dovecot-director-ce-headless[.]pe-shard-1[.]svc[.]cluster[.]local ([10[.]42[.]143[.]128]) by pe-dovecot-backend-ce-16[.]pe-dovecot-backend-ce-headless[.]pe-shard-1[.]svc[.]cluster[.]local with LMTP id p+h0BBlkHGsPDycAUMjZow:P1:P1 (envelope-from <pm_bounces[@]pm[.]mtasv[.]net>) for <alex[@]azerkamlop[.]work>; Fri, 11 Dec 2026 20:59:05 +0000
+Received: from dovecot-proxy-1[.]dovecot-proxy-headless[.]dovecot-proxy[.]svc[.]cluster[.]local ([10[.]42[.]143[.]128]) (using TLSv1.3 with cipher TLS_AES_256_GCM_SHA384 (256/256 bits)) by pe-dovecot-director-ce-0[.]pe-dovecot-director-ce-headless[.]pe-shard-1[.]svc[.]cluster[.]local with LMTPS id p+h0BBlkHGsPDycAUMjZow:P1 (envelope-from <pm_bounces[@]pm[.]mtasv[.]net>) for <alex[@]azerkamlop[.]work>; Fri, 11 Dec 2026 20:59:05 +0000
+Received: from relay[.]privateemail[.]services ([10[.]42[.]143[.]128]) by dovecot-proxy-1[.]dovecot-proxy-headless[.]dovecot-proxy[.]svc[.]cluster[.]local with LMTP id p+h0BBlkHGsPDycAUMjZow (envelope-from <pm_bounces[@]pm[.]mtasv[.]net>) for <alex[@]azerkamlop[.]work>; Fri, 11 Dec 2026 20:59:05 +0000
+Received: from asp-relay-pe[.]jellyfish[.]systems (infra-nat[.]jellyfish[.]systems [198[.]177[.]122[.]24]) (using TLSv1.3 with cipher TLS_AES_256_GCM_SHA384 (256/256 bits) key-exchange X25519 server-signature RSA-PSS (2048 bits) server-digest SHA256) (No client certificate requested) by relay[.]privateemail[.]services (Postfix) with ESMTPS id 4jmMPW0Jjpz8sWc for <alex[@]azerkamlop[.]work>; Fri, 11 Dec 2026 20:58:55 +0000 (UTC)
+Received: from mta199a-ord[.]mtasv[.]net (mta199a-ord[.]mtasv[.]net [104[.]245[.]209[.]199]) (using TLSv1.3 with cipher TLS_AES_256_GCM_SHA384 (256/256 bits) key-exchange X25519MLKEM768 server-signature RSA-PSS (2048 bits) server-digest SHA256) (No client certificate requested) by asp-relay-pe[.]jellyfish[.]systems (Postfix) with ESMTPS id 4jmMPV3ndVz3wZr for <alex[@]azerkamlop[.]work>; Fri, 11 Dec 2026 20:58:54 +0000 (UTC)
+Received: from ip-172-26-13-59[.]us-east-2[.]compute[.]internal (172[.]26[.]13[.]59) by production-pmta-useast2[.]internal[.]postmarkapp[.]com (KumoMTA 10[.]97[.]247[.]236) with ESMTP id a1e2df0bf5a511f18a8b06ffcb08082b for <alex[@]azerkamlop[.]work>; Fri, 11 Dec 2026 20:58:35 +0000
+DKIM-Signature: v=1;a=rsa-sha256;d=pm[.]mtasv[.]net;s=pm20250806;c=relaxed/relaxed;bh=[TRUNCATED];h=from:to:subject:date:mime-version:content-type:sender:cc:date:message-id;t=1797022715;x=1797627515;b=[TRUNCATED];
+DKIM-Signature: v=1;a=rsa-sha256;d=azerkamlop[.]work;s=20261211205147pm;c=relaxed/relaxed;i=mvhgaxuqbqsgiojakaaw[@]azerkamlop[.]work;t=1797022715;x=1797195515;h=date:date:from:from:message-id:reply-to:sender:subject:subject:to:to:cc:feedback-id:mime-version:content-type:content-transfer-encoding;bh=[TRUNCATED];b=[TRUNCATED]
+
+# --- LINK EXTRACT (static anchor href parsing; NEVER visited) ---
+# idx | anchor display text | defanged href (tokens/fragments/query values replaced)
+1 | 'CLAIM MY FREE BUNDLE' | hxxps://storage[.]googleapis[.]com/pmacehardwarebundleoffus/pmacehardwarebundleoffus.html#[REDACTED_TOKEN]
+2 | 'Unsubscribe' | hxxps://storage[.]googleapis[.]com/unsubacehardwarebundleoffus/unsubacehardwarebundleoffus.html#[REDACTED_TOKEN]
+3 | 'Privacy Policy' | hxxps://storage[.]googleapis[.]com/unsubacehardwarebundleoffus/unsubacehardwarebundleoffus.html#[REDACTED_TOKEN]
+
+# --- BODY EXCERPT (text/plain if present, else tag-stripped HTML; first ~900 chars; redacted+defanged) ---
+Ace Rewards - Free YETI Patriotic Bundle ACE ★ REWARDS SHOP • EARN • SAVE CONGRATULATIONS, You've Been Chosen to Receive a Free YETI Patriotic Bundle Out of thousands of Ace Hardware shoppers, your account was randomly selected for this reward. Complete a quick 2-minute survey about your shopping experience and we'll ship this bundle straight to your door — completely free. CLAIM MY FREE BUNDLE Recipient Reward ***** YETI Bundle — FREE Hi , you are receiving this email because you opted in to receive offers from our partners. Unsubscribe | Privacy Policy

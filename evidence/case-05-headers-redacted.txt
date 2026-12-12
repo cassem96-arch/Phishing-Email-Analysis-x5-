@@ -1,0 +1,35 @@
+# Case 05 - redacted header extract (source: Gmail Spam folder, RFC 822 raw view)
+# Redaction: recipient address/name/tokens -> [REDACTED_*]; hostnames, IPs, emails defanged; DKIM b=/bh= values truncated.
+# Only analysis-relevant headers retained (ARC seal/signature blobs and X-header opaque IDs omitted).
+
+From: Successful Documents <thequeuereview[@]mx[.]robly[.]com>
+To: [REDACTED_RECIPIENT]
+Delivered-To: [REDACTED_RECIPIENT]
+Return-Path: <bounces+be3a7eeb-f0-[REDACTED_EMAIL][@]mx[.]robly[.]com>
+Message-ID: <be3a7eeb-f0b3-44d2-949e-daafee8ffe58[@]mx[.]robly[.]com>
+Subject: [REDACTED_RECIPIENT]'s Direct Deposit Decision: $1,505.00
+Date: Thu, 10 Dec 2026 21:01:07 +0000
+List-Unsubscribe: <hxxps://track[.]thequeuereview[.]com/[REDACTED_TOKEN]>,<mailto:be3a7eeb-f0b3-44d2-949e-daafee8ffe58+T-4[@]mailtounsub[.]robly[.]com?subject=unsubscribe>
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="1796936467_Kd4H50QYu6OLRkJLMyCS8nur5AnbMtH3xfpqvoIm2qjsx"
+Received-SPF: pass (google[.]com: domain of bounces+be3a7eeb-f0-[REDACTED_EMAIL][@]mx[.]robly[.]com designates 100[.]42[.]195[.]72 as permitted sender) client-ip=100[.]42[.]195[.]72;
+Authentication-Results: mx[.]google[.]com; dkim=pass header.i=@mx[.]robly[.]com header.s=s2048 header.b=U5FJUYe3; dkim=pass header.i=@mx[.]robly[.]com header.s=s2048 header.b=AqzarcXk; spf=pass (google[.]com: domain of bounces+be3a7eeb-f0-[REDACTED_EMAIL][@]mx[.]robly[.]com designates 100[.]42[.]195[.]72 as permitted sender) smtp.mailfrom="bounces+be3a7eeb-f0-[REDACTED_EMAIL][@]mx[.]robly[.]com"; dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=robly[.]com
+ARC-Authentication-Results: i=1; mx[.]google[.]com; dkim=pass header.i=@mx[.]robly[.]com header.s=s2048 header.b=U5FJUYe3; dkim=pass header.i=@mx[.]robly[.]com header.s=s2048 header.b=AqzarcXk; spf=pass (google[.]com: domain of bounces+be3a7eeb-f0-[REDACTED_EMAIL][@]mx[.]robly[.]com designates 100[.]42[.]195[.]72 as permitted sender) smtp.mailfrom="bounces+be3a7eeb-f0-[REDACTED_EMAIL][@]mx[.]robly[.]com"; dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=robly[.]com
+Received: by 2002:a05:6358:610a:b0:2ce:65e4:35b6 with SMTP id 10csp3078800rws; Thu, 10 Dec 2026 13:01:07 -0800 (PST)
+Received: from o72[.]mail[.]robly[.]com (o72[.]mail[.]robly[.]com. [100[.]42[.]195[.]72]) by mx[.]google[.]com with ESMTPS id d75a77b69052e-55e9a7da9a0si2749481cf.117.2026.12.10.13.01.07 for <[REDACTED_EMAIL]> (version=TLS1_3 cipher=TLS_AES_256_GCM_SHA384 bits=256/256); Thu, 10 Dec 2026 13:01:07 -0800 (PST)
+DKIM-Signature: v=1;a=rsa-sha256;c=relaxed;s=s2048;d=mx[.]robly[.]com;h=From:To:Subject:Message-ID:MIME-Version:Content-Type:Feedback-ID:List-Unsubscribe-Post:List-Unsubscribe:Date;i=thequeuereview[@]mx[.]robly[.]com;bh=[TRUNCATED];b=[TRUNCATED]
+DKIM-Signature: v=1;a=rsa-sha256;c=relaxed/relaxed;s=s2048;d=mx[.]robly[.]com;h=From:To:Subject:Message-ID:MIME-Version:Content-Type:Feedback-ID:List-Unsubscribe-Post:List-Unsubscribe:Date;bh=[TRUNCATED];b=[TRUNCATED]
+
+# --- LINK EXTRACT (static anchor href parsing; NEVER visited) ---
+# idx | anchor display text | defanged href (tokens/fragments/query values replaced)
+1 | 'View Now' | hxxps://track[.]thequeuereview[.]com/[REDACTED_TOKEN]
+2 | '$1,505.00 Direct Deposit ➜ Confirm Availability' | hxxps://track[.]thequeuereview[.]com/[REDACTED_TOKEN]
+3 | 'site' | hxxps://localjobmatcher[.]com/home
+4 | 'Preferences' | hxxps://track[.]thequeuereview[.]com/[REDACTED_TOKEN]
+5 | 'Unsubscribe' | hxxps://track[.]thequeuereview[.]com/[REDACTED_TOKEN]
+6 | 'Click here to view the online version.' | hxxps://track[.]thequeuereview[.]com/[REDACTED_TOKEN]
+bare-url-in-text/plain | hxxps://track[.]thequeuereview[.]com/[REDACTED_TOKEN]
+
+# --- BODY EXCERPT (text/plain if present, else tag-stripped HTML; first ~900 chars; redacted+defanged) ---
+Even if you've been denied before, a $1,505.00 direct deposit may be available to you. Move to the linked site now to find out more about how to have the funds deposited into your account as soon as tomorrow. hxxps://track[.]thequeuereview[.]com/[REDACTED_TOKEN]
+We are dedicated to connecting you with local career opportunities. This service acts as a job aggregation and matching resource to help align your skills with open positions. Visit our site to view current listings. We are not the direct employer, nor do we guarantee employment or specific hiring outcomes. All hiring decisions are made solely by the respective employers, please verify job details and application requirements directly with the hiring company.

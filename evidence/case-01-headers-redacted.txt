@@ -1,0 +1,54 @@
+# Case 01 - redacted header extract (source: Gmail Spam folder, RFC 822 raw view)
+# Redaction: recipient address/name/tokens -> [REDACTED_*]; hostnames, IPs, emails defanged; DKIM b=/bh= values truncated.
+# Only analysis-relevant headers retained (ARC seal/signature blobs and X-header opaque IDs omitted).
+
+From: Susmita Saha <susmita[@]aptechstaffing[.]com>
+To: [REDACTED_RECIPIENT]
+Delivered-To: [REDACTED_RECIPIENT]
+Return-Path: <susmita[@]aptechstaffing[.]com>
+Message-ID: <CADcZCs+dsxRDnmud9ecPSSMFMN372m8dTz3vhk8MiST2Uob1KA[@]mail[.]gmail[.]com>
+Subject: URGENT OPENING in APTECH STAFFING
+Date: Fri, 11 Dec 2026 17:14:51 -0600
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="0000000000009fe893066263dc6c"
+Received-SPF: pass (google[.]com: domain of susmita[@]aptechstaffing[.]com designates 23[.]83[.]216[.]44 as permitted sender) client-ip=23[.]83[.]216[.]44;
+Authentication-Results: mx[.]google[.]com; dkim=pass header.i=@aptechstaffing[.]com header.s=hostingermail-a header.b=G1RlXujy; spf=pass (google[.]com: domain of susmita[@]aptechstaffing[.]com designates 23[.]83[.]216[.]44 as permitted sender) smtp.mailfrom=susmita[@]aptechstaffing[.]com; dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=aptechstaffing[.]com
+ARC-Authentication-Results: i=1; mx[.]google[.]com; dkim=pass header.i=@aptechstaffing[.]com header.s=hostingermail-a header.b=G1RlXujy; spf=pass (google[.]com: domain of susmita[@]aptechstaffing[.]com designates 23[.]83[.]216[.]44 as permitted sender) smtp.mailfrom=susmita[@]aptechstaffing[.]com; dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=aptechstaffing[.]com
+Received: by 2002:a05:6359:1c4:20b0:2ce:65e4:35b6 with SMTP id w4-n2csp1151380rwa; Fri, 11 Dec 2026 15:15:07 -0800 (PST)
+Received: from crimson[.]pear[.]relay[.]mailchannels[.]net (crimson[.]pear[.]relay[.]mailchannels[.]net. [23[.]83[.]216[.]44]) by mx[.]google[.]com with ESMTPS id d2e1a72fcca58-8e7f2f17900si8496231b3a.134.2026.12.11.15.15.07 for <[REDACTED_EMAIL]> (version=TLS1_3 cipher=TLS_AES_256_GCM_SHA384 bits=256/256); Fri, 11 Dec 2026 15:15:07 -0800 (PST)
+Received: from relay[.]mailchannels[.]net (localhost [127[.]0[.]0[.]1]) by relay[.]mailchannels[.]net (Postfix) with ESMTP id 44F9A402599 for <[REDACTED_EMAIL]>; Fri, 11 Dec 2026 23:15:07 +0000 (UTC)
+Received: from fir7[.]relay[.]mail[.]hostinger[.]com (100-100-12-245[.]trex-nlb[.]outbound[.]svc[.]cluster[.]local [100[.]100[.]12[.]245]) (Authenticated sender: hostingeremail) by relay[.]mailchannels[.]net (Postfix) with ESMTPA id C9EA4401E9D for <[REDACTED_EMAIL]>; Fri, 11 Dec 2026 23:15:06 +0000 (UTC)
+Received: from fir7[.]relay[.]mail[.]hostinger[.]com (fir7[.]relay[.]mail[.]hostinger[.]com [148[.]222[.]54[.]71]) (using TLSv1.3 with cipher TLS_AES_256_GCM_SHA384) by 100[.]100[.]12[.]245 (trex/8.0.2); Fri, 11 Dec 2026 23:15:07 +0000
+Received: from smtp[.]hostinger[.]com (74[.]125[.]224[.]48) by smtp[.]hostinger[.]com (KumoMTA ::ffff:127[.]0[.]0[.]1) with ESMTPSA (TLSv1_3:TLS13_AES_256_GCM_SHA384) id b333e63cf5b811f1af53bc24115bb549 for <[REDACTED_EMAIL]>; Fri, 11 Dec 2026 23:15:05 +0000
+Received: from mail-yx1-f48[.]google[.]com ([74[.]125[.]224[.]48]) by smtp[.]hostinger[.]com with ESMTPSA id +P7DJveDHGspkggAuzZs8g (envelope-from <susmita[@]aptechstaffing[.]com>) for <[REDACTED_EMAIL]>; Fri, 11 Dec 2026 23:15:03 +0000
+Received: by mail-yx1-f48[.]google[.]com with SMTP id 956f58d0204a3-677d35fd1d2so1620547d50.1 for <[REDACTED_EMAIL]>; Fri, 11 Dec 2026 15:15:03 -0800 (PST)
+DKIM-Signature: v=1;a=rsa-sha256;c=relaxed/relaxed;d=aptechstaffing[.]com;s=hostingermail-a;t=1797030903;h=from:from:reply-to:subject:subject:date:date:message-id:message-id:to:to:cc:mime-version:mime-version:content-type:content-type;bh=[TRUNCATED];b=[TRUNCATED]
+X-Hostinger-Mail-Ref: [REDACTED_TOKEN]  (note: opaque Base64 blob that decodes to JSON containing the recipient address and sender tenant; value withheld)
+
+# --- LINK EXTRACT (static anchor href parsing; NEVER visited) ---
+# idx | anchor display text | defanged href (tokens/fragments/query values replaced)
+1 | 'www[.]aptechstaffing[.]com' | hxxps://www[.]aptechstaffing[.]com/
+
+# --- BODY EXCERPT (text/plain if present, else tag-stripped HTML; first ~900 chars; redacted+defanged) ---
+*Hello [REDACTED_RECIPIENT],*
+Greetings from *Aptech Staffing*.
+Aptech Staffing is an *E-verified organization* working with *Fortune 500
+blue-chip clients* across the United States. We provide direct marketing
+and placement support to qualified professionals.
+Our experienced marketing team will promote your profile through our client
+network and internal resources. *Within one quarter, you can expect 7–8
+interview opportunities*, depending on market demand and client
+requirements.
+The expected compensation range is *$65,000 to $80,000 per annum*, which is
+*negotiable* based on skills and interview performance. The benefits
+package includes:
+ -
+ Health and medical insurance
+ -
+ 401(k) benefits
+ -
+ 14 days of paid leave
+ -
+ Relocation assistance for official purposes, where applicable
+We would like to clarify that *no percentage is deducted from your salary*.
+Our comp

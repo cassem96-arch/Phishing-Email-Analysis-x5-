@@ -1,0 +1,55 @@
+# Case 04 - redacted header extract (source: Gmail Spam folder, RFC 822 raw view)
+# Redaction: recipient address/name/tokens -> [REDACTED_*]; hostnames, IPs, emails defanged; DKIM b=/bh= values truncated.
+# Only analysis-relevant headers retained (ARC seal/signature blobs and X-header opaque IDs omitted).
+
+From: Healthcare <dgabnpkdsih[@]xwsd[.]pbastfu[.]sdfhkoiuouicvcv[.]vocalgogoboys[.]com>
+To: [REDACTED_RECIPIENT]
+Delivered-To: [REDACTED_RECIPIENT]
+Return-Path: <Returnkonnorwhitney-AbelBeard.ntt[@]sdfhkoiuouicvcv[.]vocalgogoboys[.]com>
+Return-Path: <qojbnhb5hvec_ek1s2voisghn[@]ny1mta-91[.]sailthru[.]com>
+Message-ID: <x4hBTwBCgjm.5BoQzEuHzsb.2uiY69vji2U.JavaMail.tomcat[@]ny1mta-91[.]sailthru[.]com>
+Subject: 🔔Re:Health Insurance Open-Enrollment Period is-__Here✅🔔
+Date: Fri, 11 Dec 2026 12:23:54 -0800
+List-Unsubscribe: <hxxps://ny1mta-91[.]sailthru[.]com/action/disable_email/disable?token=[REDACTED_TOKEN]&all_sections=[REDACTED_TOKEN]>
+X-Mailer: iPhone Mail (17D50406755134)
+Content-Type: multipart/report; boundary="----=_Part_086656178_331325893.8528313166296"; report-type="delivery-status"
+Received-SPF: pass (google[.]com: domain of returnkonnorwhitney-abelbeard.ntt[@]sdfhkoiuouicvcv[.]vocalgogoboys[.]com designates 162[.]247[.]153[.]214 as permitted sender) client-ip=162[.]247[.]153[.]214;
+Received-SPF: pass (google[.]com: domain of 1v0c884_registration[@]ny1mta-91[.]sailthru[.]com designates 143[.]220[.]15[.]131 as permitted sender) client-ip=143[.]220[.]15[.]131;
+Authentication-Results: mx[.]google[.]com; dkim=neutral (bad version) header.i=@vSehqJfYJyOlpCSFU[.]tumblr[.]com header.s=smtp header.b=QMDgiy96; spf=pass (google[.]com: domain of returnkonnorwhitney-abelbeard.ntt[@]sdfhkoiuouicvcv[.]vocalgogoboys[.]com designates 162[.]247[.]153[.]214 as permitted sender) smtp.mailfrom=Returnkonnorwhitney-AbelBeard.ntt[@]sdfhkoiuouicvcv[.]vocalgogoboys[.]com
+ARC-Authentication-Results: i=1; mx[.]google[.]com; dkim=neutral (bad version) header.i=@vSehqJfYJyOlpCSFU[.]tumblr[.]com header.s=smtp header.b=QMDgiy96; spf=pass (google[.]com: domain of returnkonnorwhitney-abelbeard.ntt[@]sdfhkoiuouicvcv[.]vocalgogoboys[.]com designates 162[.]247[.]153[.]214 as permitted sender) smtp.mailfrom=Returnkonnorwhitney-AbelBeard.ntt[@]sdfhkoiuouicvcv[.]vocalgogoboys[.]com
+Received: by 2002:a05:6359:1c4:20b0:2ce:65e4:35b6 with SMTP id w4-n2csp1074446rwa; Fri, 11 Dec 2026 13:51:16 -0800 (PST)
+Received: from info[.]bringings[.]com (msoid[.]school[.]faberlic[.]com. [162[.]247[.]153[.]214]) by mx[.]google[.]com with ESMTPS id 00721157ae682-8b75ebd0c78si16188907b3.112.2026.12.11.13.51.16 for <[REDACTED_EMAIL]> (version=TLS1_3 cipher=TLS_AES_256_GCM_SHA384 bits=256/256); Fri, 11 Dec 2026 13:51:16 -0800 (PST)
+Received: from nj11mta-152[.]sailthru[.]com by nj11mta-152[.]sailthru[.]com (192[.]64[.]236[.]152)
+Received: from sxplibsmtp-v01[.]prod[.]sxb1[.]secureserver[.]net (sxplibsmtp-v01[.]prod[.]sxb1[.]secureserver[.]net. 92[.]204[.]80[.]20)
+Received: from [192[.]168[.]1[.]4] (unknown [64[.]8[.]71[.]111]) by st43p00im-ztfb10061701[.]me[.]com (Postfix) with ESMTPSA id ZR6WEZMB3QV5 for <[REDACTED_EMAIL]>;Fri, 11 Dec 2026 12:23:54 -0800 (UTC)
+Received: from smtp[.]ny1mta-91[.]sailthru[.]com (enr2-mrelay-01[.]ny1mta-91[.]sailthru[.]com. ) by mx[.]google[.]com with ESMTP id qbao1fh09ffv.25.2019.02.12.06.38.06 for <[REDACTED_EMAIL]>; Fri, 11 Dec 2026 12:23:54 -0800
+Received: from pdr8-services-05v[.]prod[.]ny1mta-91[.]sailthru[.]com (HELO pdr8-services-05v) () by smtp[.]ny1mta-91[.]sailthru[.]com with SMTP; Fri, 11 Dec 2026 12:23:54 -0800
+DKIM-Signature: v=1;a=rsa-sha256;c=relaxed/relaxed;s=smtp;d=vSehqJfYJyOlpCSFU[.]tumblr[.]com;h=Date:List-Unsubscribe-Post:List-Unsubscribe:From:To:Message-ID:Subject:In-Reply-To:References:Feedback-ID:List-Owner:List-ID:Content-Type;t=1797025876;x=1797285076;bh=[TRUNCATED];b=[TRUNCATED]
+
+# --- LINK EXTRACT (static anchor href parsing; NEVER visited) ---
+# idx | anchor display text | defanged href (tokens/fragments/query values replaced)
+1 | 'FIND MY 2027 PLAN →' | hxxps://storage[.]googleapis[.]com/smpldgftregjfkrdt/tfdkjdfhgoddbgsdfjsg/jisdmlkjdsqyjsd.html#[REDACTED_TOKEN]
+2 | 'Shop 2027 Plans →' | hxxps://storage[.]googleapis[.]com/smpldgftregjfkrdt/tfdkjdfhgoddbgsdfjsg/jisdmlkjdsqyjsd.html#[REDACTED_TOKEN]
+3 | 'Unsubscribe' | hxxps://storage[.]googleapis[.]com/smpldgftregjfkrdt/tfdkjdfhgoddbgsdfjsg/jisdmlkjdsqyjsd.html#[REDACTED_TOKEN]
+bare-url-in-text/plain | hxxps://www[.]googlevideo[.]com/cp/176960692
+
+# --- BODY EXCERPT (text/plain if present, else tag-stripped HTML; first ~900 chars; redacted+defanged) ---
+You are not alone.
+ To
+stop receiving emails from William, (
+My dear Fafs,
+Because I heard your call for help I put aside everything else to start
+working for you. It's also the reason why I immediately recorded a video
+to tell you about your future. 
+Believe me, this video is ABSOLUTELY ESSENTIAL FOR YOUR FUTURE.
+You can watch it by clicking this link
+As soon as I read your name in my dream, my heart jumped, I'm certain
+we've lived things together in previous lives. It explains why we've
+met… well, we've met again!
+We haven't met again by chance, I have a mission, a brotherly duty
+towards you, to help you to access the life you deserve!
+The visions I've had leave no doubt that I must protect you from the
+negative. I must take your hand to lead you on the Path of Happiness. My
+Tarot confirmed this.
+I will guide you, Fafs! Yes, I assure you, I will guide you to a
+future 

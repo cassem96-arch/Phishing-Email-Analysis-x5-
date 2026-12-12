@@ -1,0 +1,50 @@
+case,type,indicator_defanged,role,context,verified_in_raw_message
+01,domain,aptechstaffing[.]com,sender-domain,"From/Return-Path/DKIM d= (all aligned, SPF+DKIM+DMARC pass)",True
+01,email,susmita[@]aptechstaffing[.]com,sender-address,From + envelope-from,True
+01,url,hxxps://www[.]aptechstaffing[.]com/,body-link,Only anchor in HTML body (matches display text),True
+01,ipv4,23[.]83[.]216[.]44,relay-ip,MailChannels relay that handed the message to Gmail (SPF-authorised),True
+01,ipv4,148[.]222[.]54[.]71,relay-ip,Hostinger outbound relay fir7[.]relay[.]mail[.]hostinger[.]com,True
+01,ipv4,74[.]125[.]224[.]48,submission-ip,Google mail-yx1-f48 - original submission hop (Message-ID @mail[.]gmail[.]com = composed in Gmail UI),True
+01,domain,hostinger[.]com,infra-esp,"Hosting/mail provider for sender domain - report only, do not block",True
+01,phone,+1 469-598-1875,body-phone,"Recruiter signature phone number (third-party business number, not recipient PII)",True
+02,domain,atkmpbbvd[.]us,sender-domain,"From domain (random string, no DKIM, no DMARC result)",True
+02,email,ptpwnxmlbou[@]atkmpbbvd[.]us,sender-address,From address; display name = recipient mailbox handle (redacted),True
+02,domain,copravage[.]com,return-path-domain,"Envelope-from registered domain; host label ""hexadecimal-analysis.cloudforge.org-sys"" is decoy tech wording",True
+02,domain,lunvex[.]click,helo-and-unsub,HELO of connecting host + List-Unsubscribe http URL,True
+02,url,hxxp://lunvex[.]click/LEAVE=To,list-unsubscribe,Plain-HTTP List-Unsubscribe URL,True
+02,ipv4,51[.]79[.]5[.]146,sending-ip,Connecting IP seen by Gmail (rDNS unrelated to HELO),True
+02,ipv4,216[.]244[.]76[.]116,secondary-hop-ip,"Second Received hop, HELO efianalytics[.]com (same HELO name also seen in case 03 and other spam in this mailbox)",True
+02,domain,efianalytics[.]com,helo,HELO name on hidden hop (also in other spam in this mailbox),True
+02,url,hxxps://storage[.]googleapis[.]com/convention12/convention.html,landing-page,RENEW NOW and Unsubscribe both point to this GCS-hosted HTML page (token fragment redacted),True
+02,domain,storage[.]googleapis[.]com,abused-platform,"Legitimate Google Cloud Storage host abused for phishing page - block by bucket path, not by domain",True
+03,domain,azerkamlop[.]work,sender-domain,"From domain impersonating Ace Hardware; DKIM permerror, DMARC fail at Gmail",True
+03,email,mvhgaxuqbqsgiojakaaw[@]azerkamlop[.]work,sender-address,From address (random local part),True
+03,domain,camdvr[.]org,return-path-domain,Envelope-from domain (SPF pass for sending IP) - subdomain hsggrmnudngtbvatfaaxas,True
+03,email,pm_bounces[@]pm[.]mtasv[.]net,esp-bounce,Postmark bounce address in relay chain (legit ESP abused),True
+03,email,alex[@]azerkamlop[.]work,attacker-mailbox,"Mailbox on the attacker domain that appears in Received ""for <...>"" hops (feeder/forwarding account)",True
+03,ipv4,163[.]172[.]122[.]25,sending-ip,"Connecting IP seen by Gmail; HELO efianalytics[.]com, rDNS bolifofeades[.]galaxytechrock[.]site",True
+03,domain,galaxytechrock[.]site,rdns,Reverse DNS of sending IP,True
+03,ipv4,104[.]245[.]209[.]199,esp-ip,Postmark mta199a-ord - upstream hop (do not block),True
+03,url,hxxps://storage[.]googleapis[.]com/pmacehardwarebundleoffus/pmacehardwarebundleoffus.html,landing-page,CLAIM MY FREE BUNDLE button (token fragment redacted),True
+03,url,hxxps://storage[.]googleapis[.]com/unsubacehardwarebundleoffus/unsubacehardwarebundleoffus.html,landing-page,Unsubscribe + Privacy Policy both go here (fake privacy link),True
+04,domain,vocalgogoboys[.]com,sender-domain,From domain (3 random subdomain labels xwsd.pbastfu.sdfhkoiuouicvcv),True
+04,email,dgabnpkdsih[@]xwsd[.]pbastfu[.]sdfhkoiuouicvcv[.]vocalgogoboys[.]com,sender-address,"From address, display name ""Healthcare""",True
+04,domain,bringings[.]com,helo-and-lure-contact,HELO info[.]bringings[.]com + fake-recruiter reply address in body,True
+04,email,reply[@]info[.]bringings[.]com,body-contact,Reply contact in hidden fake job-application template,True
+04,ipv4,162[.]247[.]153[.]214,sending-ip,Connecting IP seen by Gmail; rDNS msoid[.]school[.]faberlic[.]com unrelated to HELO,True
+04,domain,faberlic[.]com,rdns,Reverse DNS parent of sending IP (unrelated brand - likely stale/hijacked PTR),True
+04,ipv4,64[.]8[.]71[.]111,forged-hop-ip,"Fake ""iPhone Mail"" originating hop",True
+04,ipv4,92[.]204[.]80[.]20,forged-hop-ip,Hop claiming GoDaddy (secureserver[.]net) relay,True
+04,ipv4,192[.]64[.]236[.]152,forged-hop-ip,Hop claiming Sailthru nj11mta-152,True
+04,domain,googlevideo[.]com,abused-brand-lure,Body link/contact uses googlevideo[.]com to look like Google/YouTube - not a block target,True
+04,url,hxxps://www[.]googlevideo[.]com/cp/176960692,body-link,"Bare URL in text/plain part (""view this post on the web"")",True
+04,url,hxxps://storage[.]googleapis[.]com/smpldgftregjfkrdt/tfdkjdfhgoddbgsdfjsg/jisdmlkjdsqyjsd.html,landing-page,"FIND MY 2027 PLAN, Shop 2027 Plans, Unsubscribe all go here (token fragment redacted)",True
+04,domain,sailthru[.]com,abused-esp,"Legit ESP headers appear injected/forged (Return-Path, Message-ID, List-Unsubscribe) - report, do not block",True
+04,domain,tumblr[.]com,forged-dkim,"DKIM d= is a random subdomain of tumblr[.]com - bad version, signature invalid",True
+05,domain,robly[.]com,esp-domain,Sending ESP (SPF/DKIM/DMARC pass) - high collateral if blocked; report to ESP abuse,True
+05,email,thequeuereview[@]mx[.]robly[.]com,sender-address,Same sender address used with 4 different display names in the Spam folder,True
+05,domain,thequeuereview[.]com,tracking-domain,"Click-tracking redirector track[.]thequeuereview[.]com (destination unknown, not visited)",True
+05,url,hxxps://track[.]thequeuereview[.]com/,tracking-url,"Redirector for CTA, preferences, unsubscribe and view-online links (all paths token-redacted)",True
+05,domain,localjobmatcher[.]com,body-link,"Only non-tracking link in body (""site""), job-aggregator lead-gen brand",True
+05,url,hxxps://localjobmatcher[.]com/home,body-link,"Anchor ""site"" in disclaimer footer",True
+05,ipv4,100[.]42[.]195[.]72,sending-ip,Robly o72[.]mail[.]robly[.]com outbound IP,True

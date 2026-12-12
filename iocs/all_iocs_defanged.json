@@ -1,0 +1,398 @@
+{
+  "generated_from": "5 real Gmail Spam-folder messages; all values defanged; tokens redacted",
+  "count": 49,
+  "iocs": [
+    {
+      "case": "01",
+      "type": "domain",
+      "indicator_defanged": "aptechstaffing[.]com",
+      "role": "sender-domain",
+      "context": "From/Return-Path/DKIM d= (all aligned, SPF+DKIM+DMARC pass)",
+      "verified_in_raw_message": true
+    },
+    {
+      "case": "01",
+      "type": "email",
+      "indicator_defanged": "susmita[@]aptechstaffing[.]com",
+      "role": "sender-address",
+      "context": "From + envelope-from",
+      "verified_in_raw_message": true
+    },
+    {
+      "case": "01",
+      "type": "url",
+      "indicator_defanged": "hxxps://www[.]aptechstaffing[.]com/",
+      "role": "body-link",
+      "context": "Only anchor in HTML body (matches display text)",
+      "verified_in_raw_message": true
+    },
+    {
+      "case": "01",
+      "type": "ipv4",
+      "indicator_defanged": "23[.]83[.]216[.]44",
+      "role": "relay-ip",
+      "context": "MailChannels relay that handed the message to Gmail (SPF-authorised)",
+      "verified_in_raw_message": true
+    },
+    {
+      "case": "01",
+      "type": "ipv4",
+      "indicator_defanged": "148[.]222[.]54[.]71",
+      "role": "relay-ip",
+      "context": "Hostinger outbound relay fir7[.]relay[.]mail[.]hostinger[.]com",
+      "verified_in_raw_message": true
+    },
+    {
+      "case": "01",
+      "type": "ipv4",
+      "indicator_defanged": "74[.]125[.]224[.]48",
+      "role": "submission-ip",
+      "context": "Google mail-yx1-f48 - original submission hop (Message-ID @mail[.]gmail[.]com = composed in Gmail UI)",
+      "verified_in_raw_message": true
+    },
+    {
+      "case": "01",
+      "type": "domain",
+      "indicator_defanged": "hostinger[.]com",
+      "role": "infra-esp",
+      "context": "Hosting/mail provider for sender domain - report only, do not block",
+      "verified_in_raw_message": true
+    },
+    {
+      "case": "01",
+      "type": "phone",
+      "indicator_defanged": "+1 469-598-1875",
+      "role": "body-phone",
+      "context": "Recruiter signature phone number (third-party business number, not recipient PII)",
+      "verified_in_raw_message": true
+    },
+    {
+      "case": "02",
+      "type": "domain",
+      "indicator_defanged": "atkmpbbvd[.]us",
+      "role": "sender-domain",
+      "context": "From domain (random string, no DKIM, no DMARC result)",
+      "verified_in_raw_message": true
+    },
+    {
+      "case": "02",
+      "type": "email",
+      "indicator_defanged": "ptpwnxmlbou[@]atkmpbbvd[.]us",
+      "role": "sender-address",
+      "context": "From address; display name = recipient mailbox handle (redacted)",
+      "verified_in_raw_message": true
+    },
+    {
+      "case": "02",
+      "type": "domain",
+      "indicator_defanged": "copravage[.]com",
+      "role": "return-path-domain",
+      "context": "Envelope-from registered domain; host label \"hexadecimal-analysis.cloudforge.org-sys\" is decoy tech wording",
+      "verified_in_raw_message": true
+    },
+    {
+      "case": "02",
+      "type": "domain",
+      "indicator_defanged": "lunvex[.]click",
+      "role": "helo-and-unsub",
+      "context": "HELO of connecting host + List-Unsubscribe http URL",
+      "verified_in_raw_message": true
+    },
+    {
+      "case": "02",
+      "type": "url",
+      "indicator_defanged": "hxxp://lunvex[.]click/LEAVE=To",
+      "role": "list-unsubscribe",
+      "context": "Plain-HTTP List-Unsubscribe URL",
+      "verified_in_raw_message": true
+    },
+    {
+      "case": "02",
+      "type": "ipv4",
+      "indicator_defanged": "51[.]79[.]5[.]146",
+      "role": "sending-ip",
+      "context": "Connecting IP seen by Gmail (rDNS unrelated to HELO)",
+      "verified_in_raw_message": true
+    },
+    {
+      "case": "02",
+      "type": "ipv4",
+      "indicator_defanged": "216[.]244[.]76[.]116",
+      "role": "secondary-hop-ip",
+      "context": "Second Received hop, HELO efianalytics[.]com (same HELO name also seen in case 03 and other spam in this mailbox)",
+      "verified_in_raw_message": true
+    },
+    {
+      "case": "02",
+      "type": "domain",
+      "indicator_defanged": "efianalytics[.]com",
+      "role": "helo",
+      "context": "HELO name on hidden hop (also in other spam in this mailbox)",
+      "verified_in_raw_message": true
+    },
+    {
+      "case": "02",
+      "type": "url",
+      "indicator_defanged": "hxxps://storage[.]googleapis[.]com/convention12/convention.html",
+      "role": "landing-page",
+      "context": "RENEW NOW and Unsubscribe both point to this GCS-hosted HTML page (token fragment redacted)",
+      "verified_in_raw_message": true
+    },
+    {
+      "case": "02",
+      "type": "domain",
+      "indicator_defanged": "storage[.]googleapis[.]com",
+      "role": "abused-platform",
+      "context": "Legitimate Google Cloud Storage host abused for phishing page - block by bucket path, not by domain",
+      "verified_in_raw_message": true
+    },
+    {
+      "case": "03",
+      "type": "domain",
+      "indicator_defanged": "azerkamlop[.]work",
+      "role": "sender-domain",
+      "context": "From domain impersonating Ace Hardware; DKIM permerror, DMARC fail at Gmail",
+      "verified_in_raw_message": true
+    },
+    {
+      "case": "03",
+      "type": "email",
+      "indicator_defanged": "mvhgaxuqbqsgiojakaaw[@]azerkamlop[.]work",
+      "role": "sender-address",
+      "context": "From address (random local part)",
+      "verified_in_raw_message": true
+    },
+    {
+      "case": "03",
+      "type": "domain",
+      "indicator_defanged": "camdvr[.]org",
+      "role": "return-path-domain",
+      "context": "Envelope-from domain (SPF pass for sending IP) - subdomain hsggrmnudngtbvatfaaxas",
+      "verified_in_raw_message": true
+    },
+    {
+      "case": "03",
+      "type": "email",
+      "indicator_defanged": "pm_bounces[@]pm[.]mtasv[.]net",
+      "role": "esp-bounce",
+      "context": "Postmark bounce address in relay chain (legit ESP abused)",
+      "verified_in_raw_message": true
+    },
+    {
+      "case": "03",
+      "type": "email",
+      "indicator_defanged": "alex[@]azerkamlop[.]work",
+      "role": "attacker-mailbox",
+      "context": "Mailbox on the attacker domain that appears in Received \"for <...>\" hops (feeder/forwarding account)",
+      "verified_in_raw_message": true
+    },
+    {
+      "case": "03",
+      "type": "ipv4",
+      "indicator_defanged": "163[.]172[.]122[.]25",
+      "role": "sending-ip",
+      "context": "Connecting IP seen by Gmail; HELO efianalytics[.]com, rDNS bolifofeades[.]galaxytechrock[.]site",
+      "verified_in_raw_message": true
+    },
+    {
+      "case": "03",
+      "type": "domain",
+      "indicator_defanged": "galaxytechrock[.]site",
+      "role": "rdns",
+      "context": "Reverse DNS of sending IP",
+      "verified_in_raw_message": true
+    },
+    {
+      "case": "03",
+      "type": "ipv4",
+      "indicator_defanged": "104[.]245[.]209[.]199",
+      "role": "esp-ip",
+      "context": "Postmark mta199a-ord - upstream hop (do not block)",
+      "verified_in_raw_message": true
+    },
+    {
+      "case": "03",
+      "type": "url",
+      "indicator_defanged": "hxxps://storage[.]googleapis[.]com/pmacehardwarebundleoffus/pmacehardwarebundleoffus.html",
+      "role": "landing-page",
+      "context": "CLAIM MY FREE BUNDLE button (token fragment redacted)",
+      "verified_in_raw_message": true
+    },
+    {
+      "case": "03",
+      "type": "url",
+      "indicator_defanged": "hxxps://storage[.]googleapis[.]com/unsubacehardwarebundleoffus/unsubacehardwarebundleoffus.html",
+      "role": "landing-page",
+      "context": "Unsubscribe + Privacy Policy both go here (fake privacy link)",
+      "verified_in_raw_message": true
+    },
+    {
+      "case": "04",
+      "type": "domain",
+      "indicator_defanged": "vocalgogoboys[.]com",
+      "role": "sender-domain",
+      "context": "From domain (3 random subdomain labels xwsd.pbastfu.sdfhkoiuouicvcv)",
+      "verified_in_raw_message": true
+    },
+    {
+      "case": "04",
+      "type": "email",
+      "indicator_defanged": "dgabnpkdsih[@]xwsd[.]pbastfu[.]sdfhkoiuouicvcv[.]vocalgogoboys[.]com",
+      "role": "sender-address",
+      "context": "From address, display name \"Healthcare\"",
+      "verified_in_raw_message": true
+    },
+    {
+      "case": "04",
+      "type": "domain",
+      "indicator_defanged": "bringings[.]com",
+      "role": "helo-and-lure-contact",
+      "context": "HELO info[.]bringings[.]com + fake-recruiter reply address in body",
+      "verified_in_raw_message": true
+    },
+    {
+      "case": "04",
+      "type": "email",
+      "indicator_defanged": "reply[@]info[.]bringings[.]com",
+      "role": "body-contact",
+      "context": "Reply contact in hidden fake job-application template",
+      "verified_in_raw_message": true
+    },
+    {
+      "case": "04",
+      "type": "ipv4",
+      "indicator_defanged": "162[.]247[.]153[.]214",
+      "role": "sending-ip",
+      "context": "Connecting IP seen by Gmail; rDNS msoid[.]school[.]faberlic[.]com unrelated to HELO",
+      "verified_in_raw_message": true
+    },
+    {
+      "case": "04",
+      "type": "domain",
+      "indicator_defanged": "faberlic[.]com",
+      "role": "rdns",
+      "context": "Reverse DNS parent of sending IP (unrelated brand - likely stale/hijacked PTR)",
+      "verified_in_raw_message": true
+    },
+    {
+      "case": "04",
+      "type": "ipv4",
+      "indicator_defanged": "64[.]8[.]71[.]111",
+      "role": "forged-hop-ip",
+      "context": "Fake \"iPhone Mail\" originating hop",
+      "verified_in_raw_message": true
+    },
+    {
+      "case": "04",
+      "type": "ipv4",
+      "indicator_defanged": "92[.]204[.]80[.]20",
+      "role": "forged-hop-ip",
+      "context": "Hop claiming GoDaddy (secureserver[.]net) relay",
+      "verified_in_raw_message": true
+    },
+    {
+      "case": "04",
+      "type": "ipv4",
+      "indicator_defanged": "192[.]64[.]236[.]152",
+      "role": "forged-hop-ip",
+      "context": "Hop claiming Sailthru nj11mta-152",
+      "verified_in_raw_message": true
+    },
+    {
+      "case": "04",
+      "type": "domain",
+      "indicator_defanged": "googlevideo[.]com",
+      "role": "abused-brand-lure",
+      "context": "Body link/contact uses googlevideo[.]com to look like Google/YouTube - not a block target",
+      "verified_in_raw_message": true
+    },
+    {
+      "case": "04",
+      "type": "url",
+      "indicator_defanged": "hxxps://www[.]googlevideo[.]com/cp/176960692",
+      "role": "body-link",
+      "context": "Bare URL in text/plain part (\"view this post on the web\")",
+      "verified_in_raw_message": true
+    },
+    {
+      "case": "04",
+      "type": "url",
+      "indicator_defanged": "hxxps://storage[.]googleapis[.]com/smpldgftregjfkrdt/tfdkjdfhgoddbgsdfjsg/jisdmlkjdsqyjsd.html",
+      "role": "landing-page",
+      "context": "FIND MY 2027 PLAN, Shop 2027 Plans, Unsubscribe all go here (token fragment redacted)",
+      "verified_in_raw_message": true
+    },
+    {
+      "case": "04",
+      "type": "domain",
+      "indicator_defanged": "sailthru[.]com",
+      "role": "abused-esp",
+      "context": "Legit ESP headers appear injected/forged (Return-Path, Message-ID, List-Unsubscribe) - report, do not block",
+      "verified_in_raw_message": true
+    },
+    {
+      "case": "04",
+      "type": "domain",
+      "indicator_defanged": "tumblr[.]com",
+      "role": "forged-dkim",
+      "context": "DKIM d= is a random subdomain of tumblr[.]com - bad version, signature invalid",
+      "verified_in_raw_message": true
+    },
+    {
+      "case": "05",
+      "type": "domain",
+      "indicator_defanged": "robly[.]com",
+      "role": "esp-domain",
+      "context": "Sending ESP (SPF/DKIM/DMARC pass) - high collateral if blocked; report to ESP abuse",
+      "verified_in_raw_message": true
+    },
+    {
+      "case": "05",
+      "type": "email",
+      "indicator_defanged": "thequeuereview[@]mx[.]robly[.]com",
+      "role": "sender-address",
+      "context": "Same sender address used with 4 different display names in the Spam folder",
+      "verified_in_raw_message": true
+    },
+    {
+      "case": "05",
+      "type": "domain",
+      "indicator_defanged": "thequeuereview[.]com",
+      "role": "tracking-domain",
+      "context": "Click-tracking redirector track[.]thequeuereview[.]com (destination unknown, not visited)",
+      "verified_in_raw_message": true
+    },
+    {
+      "case": "05",
+      "type": "url",
+      "indicator_defanged": "hxxps://track[.]thequeuereview[.]com/",
+      "role": "tracking-url",
+      "context": "Redirector for CTA, preferences, unsubscribe and view-online links (all paths token-redacted)",
+      "verified_in_raw_message": true
+    },
+    {
+      "case": "05",
+      "type": "domain",
+      "indicator_defanged": "localjobmatcher[.]com",
+      "role": "body-link",
+      "context": "Only non-tracking link in body (\"site\"), job-aggregator lead-gen brand",
+      "verified_in_raw_message": true
+    },
+    {
+      "case": "05",
+      "type": "url",
+      "indicator_defanged": "hxxps://localjobmatcher[.]com/home",
+      "role": "body-link",
+      "context": "Anchor \"site\" in disclaimer footer",
+      "verified_in_raw_message": true
+    },
+    {
+      "case": "05",
+      "type": "ipv4",
+      "indicator_defanged": "100[.]42[.]195[.]72",
+      "role": "sending-ip",
+      "context": "Robly o72[.]mail[.]robly[.]com outbound IP",
+      "verified_in_raw_message": true
+    }
+  ]
+}
