@@ -8,6 +8,16 @@
 | Method | Static analysis of raw headers + MIME parts. **0 links clicked, fetched, resolved or detonated.** No WHOIS/DNS/VirusTotal lookups were made against IOCs |
 | Output | 5 case reports, 5 redacted header/link evidence files, a consolidated defanged IOC feed (CSV + JSON), and an automated redaction/defang audit |
 
+## At a glance
+
+| | |
+|---|---|
+| **Goal** | Triage the #1 real-world attack vector (phishing) the way a SOC Tier-1/Tier-2 analyst would. |
+| **Method** | Static analysis of raw headers and MIME parts of 5 real Spam-folder emails: sender vs. claimed brand, SPF/DKIM/DMARC and alignment, Received-chain walk, link inspection (0 links clicked), urgency tactics mapped to MITRE ATT&CK, IOC extraction. |
+| **Findings** | • 5 emails triaged: 3 **Malicious** (cases 02, 03, 04) and 2 **Suspicious** (cases 01, 05)<br>• 49 defanged indicators in the IOC feed, each verified against the raw message<br>• Authentication alone did not separate good from bad: cases 01 and 05 pass SPF/DKIM/DMARC and are still risky; alignment and hop forensics were the real signals |
+| **Screenshot** | Text-based evidence (no screenshots): see the [Master summary](#master-summary) table and [evidence/](evidence/). |
+| **How to run** | `python3 scripts/audit_redaction_and_defang.py` (redaction and defang audit, see [Verify it yourself](#verify-it-yourself)). |
+
 ## Master summary
 
 | Case | Claimed brand / lure | Sender domain (defanged) | SPF / DKIM / DMARC | Verdict | Key evidence |
